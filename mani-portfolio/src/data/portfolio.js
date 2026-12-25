@@ -11,6 +11,7 @@ export const profile = {
   github: 'https://github.com/madinenimanisankar98',
   linkedin: 'https://www.linkedin.com/in/TODO-your-linkedin',
   resumeUrl: '/resume.pdf',
+  photo: '/profile.jpg', // put your photo at public/profile.jpg
 };
 
 export const education = [

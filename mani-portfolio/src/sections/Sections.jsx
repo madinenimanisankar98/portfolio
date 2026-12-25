@@ -3,6 +3,7 @@ import { Github, Linkedin, Download, ChevronDown, Mail, Phone, Rocket, Clapperbo
 import { useState } from 'react';
 import Section from '../components/Section.jsx';
 import { HeroPlanet } from '../components/Scene.jsx';
+import ProfilePhoto from '../components/ProfilePhoto.jsx';
 import { profile, education, skills, projects, achievements, certifications, experience, goals } from '../data/portfolio.js';
 
 const Empty = ({ text }) => <p className="text-slate-400 italic">{text}</p>;
@@ -10,6 +11,7 @@ const Empty = ({ text }) => <p className="text-slate-400 italic">{text}</p>;
 export function Home() {
   return (
     <section id="home" className="flex min-h-screen flex-col items-center justify-center px-5 pt-24 text-center">
+      <ProfilePhoto className="h-32 w-32 md:h-40 md:w-40" />
       <HeroPlanet />
       <motion.h1 initial={{ opacity: 0, y: 30 }} animate={{ opacity: 1, y: 0 }} transition={{ duration: 0.9 }}
         className="font-display glow-text mt-4 text-4xl font-black md:text-6xl">
@@ -35,6 +37,7 @@ export function About() {
     <Section id="about" title="About Me">
       <div className="grid gap-8 md:grid-cols-2">
         <div className="space-y-4 text-slate-300">
+          <ProfilePhoto className="mb-4 h-48 w-48" />
           <p>{profile.intro}</p>
           <p>I am on the path to becoming a professional software engineer, with a focus on AI, machine learning and data science.</p>
         </div>
