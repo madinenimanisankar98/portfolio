@@ -1,0 +1,41 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+html { scroll-behavior: smooth; }
+body {
+  @apply bg-space text-slate-200 font-body antialiased;
+  background: radial-gradient(ellipse at top, #1a0b3d 0%, #05030d 60%);
+  min-height: 100vh;
+}
+.font-display { font-family: "Orbitron", ui-sans-serif, sans-serif; }
+
+.glass {
+  background: rgba(255, 255, 255, 0.04);
+  backdrop-filter: blur(14px);
+  -webkit-backdrop-filter: blur(14px);
+  border: 1px solid rgba(168, 85, 247, 0.25);
+  box-shadow: 0 0 40px rgba(124, 58, 237, 0.15), inset 0 1px 0 rgba(255, 255, 255, 0.05);
+}
+.glow-text { text-shadow: 0 0 18px rgba(168, 85, 247, 0.7); }
+
+.btn-primary {
+  @apply inline-flex items-center gap-2 rounded-full px-6 py-3 font-semibold text-white;
+  background: linear-gradient(135deg, #7c3aed, #22d3ee);
+  box-shadow: 0 0 25px rgba(124, 58, 237, 0.5);
+  transition: transform 0.2s, box-shadow 0.2s;
+}
+.btn-primary:hover { transform: translateY(-2px); box-shadow: 0 0 35px rgba(34, 211, 238, 0.5); }
+.btn-ghost {
+  @apply inline-flex items-center gap-2 rounded-full px-6 py-3 font-semibold text-slate-100;
+  border: 1px solid rgba(34, 211, 238, 0.5);
+  transition: background 0.2s;
+}
+.btn-ghost:hover { background: rgba(34, 211, 238, 0.1); }
+
+.fixed-scene { position: fixed; inset: 0; z-index: -1; pointer-events: none; }
+
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  * { animation: none !important; transition: none !important; }
+}
