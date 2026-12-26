@@ -33,7 +33,7 @@ export const projects = [
     technologies: ['Flask', 'Chart.js', 'HTML', 'CSS', 'JavaScript'],
     liveUrl: 'https://smartfin-calculator.netlify.app/',
     githubUrl: '',
-    screenshot: '',
+    screenshot: '/screenshot-smartfin.png',
   },
   {
     name: 'AI Personal Learning Assistant',
@@ -42,7 +42,7 @@ export const projects = [
     technologies: ['Flask', 'AI APIs', 'HTML', 'CSS', 'JavaScript'],
     liveUrl: 'https://learning-three-gilt.vercel.app/',
     githubUrl: 'https://github.com/madinenimanisankar98/learning',
-    screenshot: '',
+    screenshot: '/screenshot-ai-learning.png',
   },
 ];
 
