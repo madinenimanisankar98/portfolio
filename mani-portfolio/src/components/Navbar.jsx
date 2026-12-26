@@ -12,7 +12,7 @@ export default function Navbar() {
   return (
     <header className="fixed top-0 inset-x-0 z-50">
       <nav className="mx-auto flex max-w-6xl items-center justify-between px-5 py-4">
-        <a href="#home" className="font-display text-sm tracking-widest text-cyan-300 glow-text">MANI.SANKAR</a>
+        <a href="#home" className="font-display text-sm tracking-widest text-cyan-300 glow-text">MANI SANKAR</a>
         <ul className="hidden gap-5 text-sm xl:flex">
           {links.map(([label, href]) => (
             <li key={href}><a className="hover:text-cyan-300 transition-colors" href={href}>{label}</a></li>
