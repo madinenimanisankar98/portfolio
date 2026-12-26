@@ -15,8 +15,8 @@ export const profile = {
 };
 
 export const education = [
-  { level: 'School', name: 'M.C.H.S', detail: 'TODO: add years / board' },
-  { level: 'Intermediate', name: 'Sri Chaitanya College, Nellore', detail: 'TODO: add year / stream' },
+  { level: 'School', name: 'M.C.H.S', detail: 'SSC (10th Class), 2022–2023' },
+  { level: 'Intermediate', name: 'Sri Chaitanya College, Nellore', detail: '11th: 2023–2024, 12th: 2024–2025' },
   { level: 'Current Education', name: 'B.Tech, Artificial Intelligence and Data Science', detail: '2nd Year' },
 ];
 
