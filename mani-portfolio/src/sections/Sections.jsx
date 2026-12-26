@@ -4,6 +4,7 @@ import { useState } from 'react';
 import Section from '../components/Section.jsx';
 import { HeroPlanet } from '../components/Scene.jsx';
 import ProfilePhoto from '../components/ProfilePhoto.jsx';
+import ResumeButton from '../components/ResumeButton.jsx';
 import { profile, education, skills, projects, achievements, certifications, experience, goals } from '../data/portfolio.js';
 
 const Empty = ({ text }) => <p className="text-slate-400 italic">{text}</p>;
@@ -21,7 +22,7 @@ export function Home() {
       <p className="mx-auto mt-6 max-w-2xl text-slate-300">{profile.intro}</p>
       <div className="mt-8 flex flex-wrap justify-center gap-4">
         <a href="#about" className="btn-primary">Explore My Universe</a>
-        <a href={profile.resumeUrl} download className="btn-ghost"><Download size={18} /> Download Resume</a>
+        <ResumeButton />
       </div>
       <div className="mt-8 flex gap-5">
         <a href={profile.github} target="_blank" rel="noreferrer" aria-label="GitHub" className="hover:text-cyan-300"><Github /></a>
